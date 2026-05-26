@@ -1,0 +1,9 @@
+app:
+  name: test-fresh-checkpoint
+  version: 1.0.0
+  debug: true
+
+database:
+  host: localhost
+  port: 5432
+  name: testdb
