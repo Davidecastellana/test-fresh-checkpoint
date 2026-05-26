@@ -1,0 +1,9 @@
+{
+  "items": [
+    { "id": 1, "name": "Item One", "active": true },
+    { "id": 2, "name": "Item Two", "active": false },
+    { "id": 3, "name": "Item Three", "active": true },
+    { "id": 4, "name": "Item Four", "active": false },
+    { "id": 5, "name": "Item Five", "active": true }
+  ]
+}
